@@ -104,3 +104,7 @@ venv.bak/
 .mypy_cache/
 
 .idea/*
+.DS_Store
+
+# AWS SDK
+/enumerate_iam/aws-sdk-js/
